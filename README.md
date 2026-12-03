@@ -126,8 +126,8 @@ In progress:
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img height="200" src="https://github-readme-stats.vercel.app/api?username=Juju18-ux&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
-  <img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juju18-ux&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
+  <img height="200" src="https://github-stats-extended.vercel.app/api?username=Juju18-ux&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
+  <img height="200" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Juju18-ux&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
 </div>
 
 ---

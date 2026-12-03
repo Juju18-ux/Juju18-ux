@@ -126,8 +126,8 @@ In progress:
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Juju18-ux&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juju18-ux&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
+  <img height="200" src="https://github-readme-stats.vercel.app/api?username=Juju18-ux&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
+  <img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juju18-ux&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
 </div>
 
 ---
@@ -138,15 +138,15 @@ In progress:
 
 <table>
   <tr>
-    <td align="center" width="140">
+    <td align="center" width="160">
       <a href="https://www.linkedin.com/in/fabian-owuor"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" title="LinkedIn" width="42" height="42" /></a>
       <br /><b>LinkedIn</b>
     </td>
-    <td align="center" width="140">
+    <td align="center" width="160">
       <a href="mailto:owuorfabian98@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" title="Gmail" width="42" height="42" /></a>
       <br /><b>Gmail</b>
     </td>
-    <td align="center" width="140">
+    <td align="center" width="160">
       <a href="https://fabian-owuor-one.vercel.app/"><img src="https://cdn.simpleicons.org/vercel/1A8F7A" alt="Portfolio" title="Portfolio" width="42" height="42" /></a>
       <br /><b>My Portfolio</b>
     </td>

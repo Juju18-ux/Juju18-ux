@@ -137,7 +137,7 @@ In progress:
 ### Activity Overview
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Juju18-ux&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117" alt="Juju18-ux's activity graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Juju18-ux&theme=tokyonight" alt="Juju18-ux's activity overview" />
 </div>
 
 ---

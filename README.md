@@ -134,10 +134,10 @@ In progress:
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Juju18-ux&theme=tokyonight&hide_border=true&background=0D1117" alt="Juju18-ux's GitHub streak" />
 </div>
 
-### Activity Overview
+### 📅 Contribution Calendar
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Juju18-ux&theme=tokyonight" alt="Juju18-ux's activity overview" />
+  <img src="https://ghchart.rshah.org/00C6FF/Juju18-ux" alt="Juju18-ux's GitHub contribution calendar" />
 </div>
 
 ---
